@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maimaimaiya.github.io/sitemap.xml
